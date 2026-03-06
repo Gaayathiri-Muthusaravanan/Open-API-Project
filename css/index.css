@@ -1,0 +1,83 @@
+body {
+    font-family: Arial, sans-serif;
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;   
+    align-items:center;  
+    background-image: url("../images/skyProfile.png");
+}
+#home{
+    background-color: rgba(255, 255, 255, 0.456);
+    border-radius: 5px;
+    min-height: 70vh;
+    width:70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+#home>section{
+    padding: 20px 20px;
+}
+#heading{
+    color:white;
+    font-size: xx-large;
+    font-weight: 600;
+}
+#location{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+
+}
+#location>div{
+    padding: 10px ;
+}
+#locationDisplay{
+    font-size: x-large;
+}
+#weatherImage{
+    width: 150px;
+    height: 150px;
+}
+#weatherDisplay{
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    text-align: center;
+}
+.displayItem{
+    padding:20px;
+}
+form>input
+{
+  padding:10px 20px;
+  border:none;
+  border-radius:6px;
+  
+  color:rgb(0, 0, 0);
+  font-size:16px;
+  cursor:pointer;
+}
+
+#getCurrentWeather{
+    background-color:#2980b9;
+    color:white;
+}
+
+#currentWeatherContainer{
+    
+    padding: 20px;
+   
+    text-align: center;
+    font-size: 18px;
+    line-height: 2.8;
+  
+    color: black;
+   
+}
+
