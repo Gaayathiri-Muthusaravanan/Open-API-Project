@@ -26,7 +26,7 @@ function locationDisplay(cityName){
 
         navMenu.innerHTML = `
             <button id="showTemp">Temperature</button>
-            <button id="showCondition">Weather Condition</button`;
+            <button id="showCondition">Weather Condition</button>`;
 
         document.getElementById("showTemp").addEventListener("click", function(){
     weatherTemperature(lat, lon);
